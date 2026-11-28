@@ -34,10 +34,18 @@ OnlineBookStore-PostgreSQL/
 │   ├── 01_table_structure.sql
 │   ├── 02_basic_queries.sql
 │   └── 03_advanced_queries.sql
-├── screenshots/
+├── screenshot/
 ├── README.md
 └── .gitignore
 ```
+
+## Database Screenshots
+
+### Books Table Preview
+
+The books table contains book IDs, titles, authors, genres, publication years, prices, and stock quantities.
+
+![Books table preview](screenshot/Screenshot%202026-11-28%20235024.png)
 
 ## SQL Work Covered
 
