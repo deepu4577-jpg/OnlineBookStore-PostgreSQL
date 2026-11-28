@@ -1,0 +1,16 @@
+# Private datasets and customer data
+*.csv
+*.xlsx
+*.xls
+
+# Local editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets, logs, backups
+.env
+*.log
+*.dump
+*.backup
+*.sql.gz
